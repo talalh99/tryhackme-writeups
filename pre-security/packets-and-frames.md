@@ -1,8 +1,8 @@
 # Packets & Frames
 
 **Path:** Pre Security (SEC0)
-**Status:** Completed
-**Date completed:** Dec 12, 2026
+**Status:** In progress
+**Date completed:**
 
 ## 1. Objective
 Understand how data is broken into packets and frames to travel across a network, and how TCP manages a connection from start to finish.
