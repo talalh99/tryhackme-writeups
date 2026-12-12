@@ -18,3 +18,8 @@ Learn the fundamental networking framework that determines the various stages in
 
 ## 4. Key takeaway
 Understanding how each layer plays a major role on the network — data is handled in stages, and each layer has its own job in getting it from sender to receiver. The dungeon game was a good test of remembering the layers in order, and mixing up Session/Application a couple of times showed exactly where to focus.
+
+## Screenshots
+![OSI Dungeon start](images/osi-01-dungeon-start.png)
+![OSI Dungeon doors](images/osi-02-dungeon-doors.png)
+![OSI Dungeon complete](images/osi-03-dungeon-complete.png)
