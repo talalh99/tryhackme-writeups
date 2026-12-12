@@ -17,7 +17,7 @@ Hands-on lab documentation from my TryHackMe learning paths, written in my own w
 | [Operating System Security](pre-security/operating-system-security.md) | OS hardening, updates, access control | Completed — Nov 22, 2026 |
 | [What is Networking?](pre-security/what-is-networking.md) | IP/MAC addressing, ping, ICMP | Completed — Dec 12, 2026 |
 | [OSI Model](pre-security/osi-model.md) | 7 layers, encapsulation, protocols per layer | Completed — Dec 12, 2026 |
-| [Packets & Frames](pre-security/packets-and-frames.md) | TCP handshake, SYN/ACK/FIN, packets vs frames | In progress |
+| [Packets & Frames](pre-security/packets-and-frames.md) | TCP handshake, SYN/ACK/FIN, packets vs frames | Completed — Dec 12, 2026 |
 | [DNS in Detail](pre-security/dns-in-detail.md) | Record types, resolution process | Not started |
 | [HTTP in Detail](pre-security/http-in-detail.md) | Methods, status codes, headers, cookies | Not started |
 
