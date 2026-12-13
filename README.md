@@ -20,7 +20,7 @@ Hands-on lab documentation from my TryHackMe learning paths, written in my own w
 | [Packets & Frames](pre-security/packets-and-frames.md) | TCP handshake, SYN/ACK/FIN, packets vs frames | Completed — Dec 12, 2026 |
 | [Extending Your Network](pre-security/extending-your-network.md) | Port forwarding, firewalls, VPN, network simulator | Completed — Dec 12, 2026 |
 | [DNS in Detail](pre-security/dns-in-detail.md) | Record types, resolution process | Completed — Dec 12, 2026 |
-| [HTTP in Detail](pre-security/http-in-detail.md) | Methods, status codes, headers, cookies | Not started |
+| [HTTP in Detail](pre-security/http-in-detail.md) | Methods, status codes, headers, cookies | Completed — Dec 12, 2026 |
 
 ## Cyber Security 101 (SEC1)
 
